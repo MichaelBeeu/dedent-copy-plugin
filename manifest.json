@@ -1,0 +1,10 @@
+{
+	"id": "dedent-copy-plugin",
+	"name": "Dedent Copy Plugin",
+	"version": "0.1.1",
+	"minAppVersion": "1.11.4",
+	"description": "Copy and dedent text for Obsidian.",
+	"author": "Michael Beeuwsaert",
+	"authorUrl": "https://beeuwsaert.com",
+	"isDesktopOnly": false
+}
